@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Starthrow · Steam page mock-up</title>
+<meta name="claude:search" content="A mock-up of how the Steam store page for Starthrow, a dice roguelike about throwing glowing dice at constellations, could look. It shows the trailer, screenshots, store text and tags, and the game's capsule art in the other places Steam shows it. It is styled like a dark Steam store page and labelled as a mock-up, not a live page.">
+<style>
+:root{--bg:#1b2838;--ink:#c6d4df;--soft:#acb2b8;--muted:#8f98a0;--dim:#556772;--link:#66c0f4;--panel:#0f1922;--line:#2a475e}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.45 "Motiva Sans","Segoe UI",Arial,Helvetica,sans-serif}
+a{color:var(--link);text-decoration:none}
+img,video{display:block;max-width:100%}
+.notice{position:sticky;top:0;z-index:9;background:#0b141c;color:#c6d4df;font-size:14px;letter-spacing:.02em;text-align:center;padding:10px 12px;border-bottom:1px solid #000;box-shadow:0 2px 10px #0008}
+.notice b{color:#ffe1a3;font-weight:600}
+.page{position:relative;overflow:hidden;padding-bottom:40px}
+.backdrop{position:absolute;left:50%;top:0;width:1438px;height:810px;transform:translateX(-50%);
+  background:url(capsules/page-background_1438x810.jpg) center top/cover no-repeat}
+.backdrop:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,var(--bg))}
+.wrap{position:relative;width:1200px;margin:0 auto;padding:22px 0 0}
+.crumbs{color:var(--muted);font-size:12px}
+.crumbs a{color:var(--muted)}
+.title-row{display:flex;align-items:center;justify-content:space-between;margin:4px 0 14px}
+.title-row h1{margin:0;color:#fff;font-size:28px;font-weight:400;letter-spacing:.01em}
+.hub{background:#ffffff14;color:#c6d4df;border-radius:2px;padding:6px 14px;font-size:12px}
+.glance{display:grid;grid-template-columns:800px 376px;gap:24px;background:linear-gradient(90deg,#0f1922e6,#0f192299);padding:0;border-radius:3px}
+.media{background:#000}
+.stage{position:relative;width:800px;height:450px;overflow:hidden;background:#000}
+.stage video,.stage img.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.strip{display:flex;gap:4px;padding:6px 0 4px;overflow-x:auto;background:#000}
+.strip button{flex:0 0 auto;width:116px;height:65px;padding:0;border:2px solid transparent;background:#111 center/cover;cursor:pointer;position:relative;opacity:.8}
+.strip button.on{border-color:#fff;opacity:1}
+.strip button.play:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-40%,-50%);border:10px solid transparent;border-left:16px solid #fff;filter:drop-shadow(0 0 3px #000)}
+.side{padding:0 0 12px}
+.side .capsule{width:376px;height:176px;object-fit:cover}
+.sd{margin:12px 14px 12px 0;color:var(--ink);font-size:13px;line-height:19px}
+.facts{display:grid;grid-template-columns:104px 1fr;row-gap:5px;margin:0 0 12px;font-size:11px}
+.facts dt{color:var(--dim);text-transform:uppercase;letter-spacing:.04em}
+.facts dd{margin:0;color:var(--ink)}
+.facts dd.none{color:var(--muted)}
+.tags-label{color:var(--dim);font-size:11px;margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:3px}
+.tags a{background:#67c1f533;color:#67c1f5;padding:2px 7px;border-radius:2px;font-size:11px;line-height:19px}
+.actions{display:flex;gap:6px;margin:14px 0 22px;padding:12px;background:linear-gradient(90deg,#0f1922cc,#0f192255);border-radius:3px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;border-radius:2px;padding:0 15px;height:32px;font-size:14px;color:#fff;background:#3d6c8d;border:0}
+.btn.primary{background:linear-gradient(90deg,#06bfff,#2d73ff);font-weight:500}
+.btn.quiet{background:#ffffff1a;color:#c6d4df}
+.actions .spacer{flex:1}
+.actions .note{color:var(--muted);font-size:12px}
+.columns{display:grid;grid-template-columns:780px 384px;gap:36px}
+.box{position:relative;background:linear-gradient(90deg,#1e3b55,#183048);border-radius:3px;padding:16px 18px;margin-bottom:22px}
+.box h3{margin:0 0 4px;color:#fff;font-size:21px;font-weight:400}
+.box p{margin:0;color:var(--soft)}
+.box .buy{position:absolute;right:16px;bottom:-14px;display:flex;background:#000;padding:2px;border-radius:2px}
+.green{background:linear-gradient(90deg,#75b022,#588a1b);color:#d2efa9;padding:0 16px;height:30px;display:flex;align-items:center;font-size:14px;border-radius:2px}
+.soon{background:#0e1a25;border:1px solid #2a475e66;border-radius:3px;padding:16px 18px;margin:34px 0 26px;color:var(--soft)}
+.soon b{color:#fff;font-weight:500}
+.soon .date{color:var(--link)}
+h2.section{margin:30px 0 12px;color:#fff;font-size:14px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;padding-bottom:6px;
+  background:linear-gradient(90deg,#3b6e8c 0,#3b6e8c00 70%) left bottom/100% 1px no-repeat}
+.about{color:var(--soft);font-size:14px;line-height:1.6}
+.about p{margin:0 0 20px}
+.about .lead{color:#dfe3e6;font-weight:600;font-size:15px;margin-bottom:24px}
+.about .banner{margin:28px 0 10px}
+.about video{width:100%;height:auto;margin:0 0 12px;border-radius:2px}
+.about ul{margin:6px 0 0;padding-left:20px}
+.about li{margin:0 0 6px}
+.about li b{color:#dfe3e6}
+.reqs{display:grid;grid-template-columns:1fr 1fr;gap:24px;color:var(--soft);font-size:12px}
+.reqs h4{margin:0 0 8px;color:#fff;font-size:12px;letter-spacing:.06em;font-weight:500}
+.reqs ul{list-style:none;margin:0;padding:0}
+.reqs li{margin:0 0 4px}
+.reqs li b{color:var(--muted);font-weight:400}
+.legal{margin-top:26px;color:var(--dim);font-size:11px}
+.panel{background:#0f192299;border-radius:3px;padding:12px 14px;margin-bottom:14px}
+.feature{display:flex;align-items:center;gap:10px;padding:7px 0;color:var(--ink);font-size:13px}
+.feature svg{width:26px;height:26px;flex:none}
+.langs{width:100%;border-collapse:collapse;font-size:12px}
+.langs th{color:var(--dim);font-weight:400;text-align:center;padding:4px}
+.langs th:first-child,.langs td:first-child{text-align:left}
+.langs td{padding:5px 4px;text-align:center;border-top:1px solid #ffffff0d}
+.check{color:#8bc53f}
+.details{display:grid;grid-template-columns:96px 1fr;row-gap:5px;font-size:12px}
+.details dt{color:var(--dim)}
+.details dd{margin:0}
+/* Appendix */
+.appendix{width:1200px;margin:10px auto 60px;padding-top:26px;border-top:1px solid #ffffff14}
+.appendix>h2{color:#fff;font-weight:400;font-size:20px;margin:0 0 4px}
+.appendix>p{color:var(--muted);margin:0 0 22px}
+.ctx{display:grid;gap:26px}
+.ctx h3{color:#c6d4df;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin:0 0 10px}
+.ctx small{color:var(--muted);font-size:12px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.search{background:linear-gradient(90deg,#16202d,#1b2838);border-radius:2px}
+.search .res{display:flex;align-items:center;gap:12px;padding:5px;background:#ffffff08;border-bottom:1px solid #00000033}
+.search .res img{width:231px;height:87px}
+.search .res .t{color:#c7d5e0;font-size:15px}
+.search .res .s{color:#8f98a0;font-size:12px}
+.search .res .p{margin-left:auto;color:#c7d5e0;font-size:12px;padding-right:12px}
+.search .res.other{opacity:.45}
+.search .res.other .ph{width:231px;height:87px;background:#2a3f52}
+.tiny{display:flex;gap:16px;align-items:flex-end;margin-top:12px;background:var(--bg);padding:12px}
+.tiny img{image-rendering:auto}
+.carousel{display:grid;grid-template-columns:616px 1fr;background:#0f1922;border-radius:2px;overflow:hidden;box-shadow:0 0 12px #000a}
+.carousel .info{padding:14px 16px;background:linear-gradient(180deg,#1d3b52,#0f1922)}
+.carousel .info .t{color:#fff;font-size:22px;margin-bottom:8px}
+.carousel .grid{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:10px}
+.hover{width:320px;background:linear-gradient(180deg,#e3eaef,#c5ccd3);color:#30455a;border-radius:3px;padding:10px;box-shadow:0 0 14px #000}
+.hover .t{font-size:15px;color:#222d3d}
+.hover .d{font-size:11px;color:#556b80;margin-bottom:6px}
+.hover img{margin-bottom:4px}
+.hover .tags a{background:#96a3ae;color:#e3eaef}
+.library{display:grid;grid-template-columns:repeat(5,150px);gap:14px;background:#22272f;padding:16px;border-radius:2px}
+.library .ph{height:225px;background:linear-gradient(160deg,#3a4450,#2a3038);border-radius:2px}
+.hero{position:relative;height:388px;background:url(capsules/library-hero_3840x1240.jpg) center/cover;border-radius:2px;overflow:hidden}
+.hero img{position:absolute;left:40px;bottom:30px;width:420px}
+.narrow{display:flex;align-items:flex-end;gap:14px;margin-top:14px}
+.narrow small{color:var(--muted);font-size:12px}
+.hero.deck{width:480px;height:155px;flex:none;background-size:auto 100%}
+.hero.deck img{left:16px;bottom:10px;width:170px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.grid4 img{margin:0}
+</style>
+</head>
+<body>
+<div class="notice"><b>Mock-up:</b> how the Steam store page for Starthrow could look. It isn't a real Steam page, and nothing on it is live.</div>
+<div class="page">
+  <div class="backdrop"></div>
+  <div class="wrap">
+    <div class="crumbs"><a>All Games</a> › <a>Indie Games</a> › <a>Starthrow</a></div>
+    <div class="title-row"><h1>Starthrow</h1><span class="hub">Community Hub</span></div>
+
+    <section class="glance">
+      <div class="media">
+        <div class="stage" id="stage"></div>
+        <div class="strip" id="strip"></div>
+      </div>
+      <aside class="side">
+        <img class="capsule" src="capsules/header-capsule_920x430.jpg" alt="Starthrow">
+        <p class="sd" id="sd"></p>
+        <dl class="facts">
+          <dt>All reviews:</dt><dd class="none">No user reviews</dd>
+          <dt>Release date:</dt><dd>Coming soon</dd>
+          <dt>Developer:</dt><dd><a>Your studio</a></dd>
+          <dt>Publisher:</dt><dd><a>Your studio</a></dd>
+        </dl>
+        <div class="tags-label">Popular user-defined tags for this product:</div>
+        <div class="tags" id="toptags"></div>
+      </aside>
+    </section>
+
+    <div class="actions">
+      <span class="btn primary">♥ Add to your wishlist</span>
+      <span class="btn quiet">Follow</span>
+      <span class="btn quiet">Ignore</span>
+      <span class="spacer"></span>
+      <span class="note">Wishlisters get an email when the game launches</span>
+    </div>
+
+    <section class="columns">
+      <div class="left">
+        <div class="box">
+          <h3>Download Starthrow Demo</h3>
+          <p>Throw your first dice before launch.</p>
+          <div class="buy"><span class="green">Download</span></div>
+        </div>
+        <div class="soon">
+          <b>This game is not yet available on Steam</b><br>
+          Planned release date: <span class="date">Coming soon</span><br>
+          Interested? Add to your wishlist and get notified when it becomes available.
+        </div>
+
+        <h2 class="section">About this game</h2>
+        <div class="about">
+          <p class="lead">Fly from the Amber Reach to the Last Light, throwing dice at the constellations that block your way. At the end of the sky waits a black hole, and it only counts your biggest hit.</p>
+
+          <img class="banner" src="banners/banner-1-throw.jpg" alt="Throw the stars">
+          <video src="gifs/loop-1-throw.mp4" poster="gifs/loop-1-throw.jpg" autoplay muted loop playsinline></video>
+          <p>Hold the dice you want, reroll the rest, then cast. Every matching group scores at once: a pair and a triple make a Full house, four and two a Tower house, eight of a kind a Total eclipse. Chips times Mult is the damage you deal.</p>
+
+          <img class="banner" src="banners/banner-2-red-die.jpg" alt="Match the red die">
+          <video src="gifs/loop-2-red.mp4" poster="gifs/loop-2-red.jpg" autoplay muted loop playsinline></video>
+          <p>Every constellation rolls a red die of its own. Match its number to earn Dust and keep its shield down. Miss, and the shield eats into your next cast.</p>
+
+          <img class="banner" src="banners/banner-3-combos.jpg" alt="Discover 28 combos">
+          <video src="gifs/loop-3-combo.mp4" poster="gifs/loop-3-combo.jpg" autoplay muted loop playsinline></video>
+          <p>Combos climb six tiers, from Common to Eclipse. The first time you land one, it lights up in your combo book and pays out XP, and your Star Atlas turns that XP into new relics for future runs.</p>
+
+          <img class="banner" src="banners/banner-4-night-market.jpg" alt="Shop the Night Market">
+          <video src="gifs/loop-4-market.mp4" poster="gifs/loop-4-market.jpg" autoplay muted loop playsinline></video>
+          <p>Between fights, spend Dust on relics, dice upgrades and tools, and take a free spin at every market for a relic of its own. Recruit new dice as you go: Frost adds Chips, Ember adds Mult, a Joker copies your best number.</p>
+
+          <img class="banner" src="banners/banner-5-black-hole.jpg" alt="Feed the black hole">
+          <video src="gifs/loop-5-hole.mp4" poster="gifs/loop-5-hole.jpg" autoplay muted loop playsinline></video>
+          <p>Clear all 24 fights and the run ends at a black hole. Choose a lens, take three shots, and your best hit goes on the global board. The best hits run into the billions.</p>
+
+          <img src="banners/divider.png" alt="">
+          <ul>
+            <li><b>24 fights</b> across eight sectors, each under its own sky</li>
+            <li><b>28 combos</b> in six tiers, from Pair to Supercluster</li>
+            <li><b>74 relics</b>, seven kinds of dice and three black-hole lenses</li>
+            <li><b>A daily run</b> with one seed for everyone, and a Relaxed mode with an extra cast per fight</li>
+            <li><b>A global board</b> that replays every posted run to check its score</li>
+            <li>No real-money gambling and no microtransactions</li>
+          </ul>
+        </div>
+
+        <h2 class="section">System requirements</h2>
+        <div class="reqs">
+          <div><h4>MINIMUM:</h4><ul>
+            <li><b>OS:</b> Windows 10 64-bit</li><li><b>Processor:</b> Dual-core 2.0 GHz</li><li><b>Memory:</b> 4 GB RAM</li>
+            <li><b>Graphics:</b> Intel HD 520 or better</li><li><b>Storage:</b> 400 MB available space</li></ul></div>
+          <div><h4>RECOMMENDED:</h4><ul>
+            <li><b>OS:</b> Windows 11 64-bit</li><li><b>Processor:</b> Quad-core 2.5 GHz</li><li><b>Memory:</b> 8 GB RAM</li>
+            <li><b>Graphics:</b> Dedicated GPU from 2016 or later</li><li><b>Storage:</b> 400 MB available space</li></ul></div>
+        </div>
+        <div class="legal">© 2027 Your studio. All rights reserved.</div>
+      </div>
+
+      <div class="right">
+        <div class="panel">
+          <div class="feature"><svg viewBox="0 0 26 26"><circle cx="13" cy="9" r="5" fill="#66c0f4"/><path d="M4 24c0-5 4-8 9-8s9 3 9 8z" fill="#66c0f4"/></svg>Single-player</div>
+          <div class="feature"><svg viewBox="0 0 26 26"><circle cx="9" cy="9" r="4" fill="#66c0f4"/><circle cx="18" cy="10" r="3.4" fill="#66c0f4" opacity=".7"/><path d="M2 23c0-4 3-7 7-7s7 3 7 7zM14 23c.5-3.6 2.4-6 5-6 3 0 5 2.4 5 6z" fill="#66c0f4"/></svg>Family Sharing</div>
+        </div>
+        <div class="panel">
+          <table class="langs">
+            <tr><th>Languages:</th><th>Interface</th><th>Full Audio</th><th>Subtitles</th></tr>
+            <tr><td>English</td><td class="check">✔</td><td></td><td></td></tr>
+          </table>
+        </div>
+        <div class="panel">
+          <dl class="details">
+            <dt>Title:</dt><dd>Starthrow</dd>
+            <dt>Genre:</dt><dd><a>Casual</a>, <a>Indie</a>, <a>Strategy</a></dd>
+            <dt>Developer:</dt><dd><a>Your studio</a></dd>
+            <dt>Publisher:</dt><dd><a>Your studio</a></dd>
+            <dt>Release date:</dt><dd>Coming soon</dd>
+          </dl>
+          <div style="margin-top:10px"><a>Visit the website</a> · <a>Discord</a></div>
+        </div>
+        <div class="panel">
+          <div class="tags-label">All 20 tags, in order</div>
+          <div class="tags" id="alltags"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<section class="appendix">
+  <h2>Elsewhere on Steam</h2>
+  <p>The same capsules where Steam shows them, at the sizes it uses.</p>
+  <div class="ctx">
+    <div class="row2">
+      <div>
+        <h3>Search results</h3>
+        <div class="search">
+          <div class="res other"><div class="ph"></div><div><div class="t">Another game</div><div class="s">12 Mar, 2026</div></div></div>
+          <div class="res"><img src="capsules/small-capsule_462x174.jpg" alt=""><div><div class="t">Starthrow</div><div class="s">Coming soon</div></div><div class="p">Wishlist</div></div>
+          <div class="res other"><div class="ph"></div><div><div class="t">Another game</div><div class="s">4 Nov, 2025</div></div></div>
+        </div>
+        <h3 style="margin-top:20px">Small capsule at 120×45 and 184×69</h3>
+        <div class="tiny">
+          <img src="capsules/small-capsule_462x174.jpg" width="120" height="45" alt="">
+          <img src="capsules/small-capsule_462x174.jpg" width="184" height="69" alt="">
+          <small>The smallest sizes Steam uses.</small>
+        </div>
+      </div>
+      <div>
+        <h3>Hover card</h3>
+        <div class="hover">
+          <div class="t">Starthrow</div>
+          <div class="d">Release date: Coming soon</div>
+          <div class="grid4"><img src="screenshots/thumbs/01-fight-jade-king.jpg" alt=""><img src="screenshots/thumbs/02-combo-impact.jpg" alt="">
+          <img src="screenshots/thumbs/03-choose-target.jpg" alt=""><img src="screenshots/thumbs/04-night-market.jpg" alt=""></div>
+          <div class="tags" id="hovertags" style="margin-top:6px"></div>
+        </div>
+        <small style="display:block;margin-top:8px">Shoppers judge here: the first four screenshots and the top five tags.</small>
+      </div>
+    </div>
+    <div>
+      <h3>Front-page carousel</h3>
+      <div class="carousel">
+        <img src="capsules/main-capsule_1232x706.jpg" width="616" height="353" alt="">
+        <div class="info">
+          <div class="t">Starthrow</div>
+          <div class="grid">
+            <img src="screenshots/thumbs/01-fight-jade-king.jpg" alt=""><img src="screenshots/thumbs/02-combo-impact.jpg" alt="">
+            <img src="screenshots/thumbs/03-choose-target.jpg" alt=""><img src="screenshots/thumbs/04-night-market.jpg" alt="">
+          </div>
+          <div class="tags" id="cartags"></div>
+          <div style="margin-top:10px;color:#c6d4df">Coming soon</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h3>Library: capsule, hero and logo</h3>
+      <div class="library">
+        <div class="ph"></div>
+        <img src="capsules/library-capsule_600x900.jpg" width="150" height="225" alt="">
+        <div class="ph"></div><div class="ph"></div><div class="ph"></div>
+      </div>
+      <div class="hero" style="margin-top:14px"><img src="capsules/library-logo-wordmark_1280x720.png" alt=""></div>
+      <div class="narrow"><div class="hero deck"><img src="capsules/library-logo-wordmark_1280x720.png" alt=""></div><small>A narrower library window crops to the centre.</small></div>
+    </div>
+    <div class="row2">
+      <div>
+        <h3>Vertical capsule (seasonal sales)</h3>
+        <img src="capsules/vertical-capsule_748x896.jpg" width="374" height="448" alt="">
+      </div>
+      <div>
+        <h3>Header capsule (lists and recommendations)</h3>
+        <img src="capsules/header-capsule_920x430.jpg" width="460" height="215" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+const sd = 'A dice roguelike where every match scores. Throw glowing dice at 24 constellations, match their red die for Dust, buy relics at the Night Market, then take three shots at a black hole and put your best hit on the global board.';
+document.getElementById('sd').textContent = sd;
+const tags = ['Dice','Roguelike Deckbuilder','Roguelite','Score Attack','Space','Strategy','Roguelike','Deckbuilding','Replay Value',
+  'Turn-Based Combat','Casual','Atmospheric','Stylized','Colorful','Board Game','Procedural Generation','2D','Singleplayer','Arcade','Indie'];
+const pills = (list, more) => list.map(t => `<a>${t}</a>`).join('') + (more ? '<a>+</a>' : '');
+document.getElementById('toptags').innerHTML = pills(tags.slice(0, 5), true);
+document.getElementById('alltags').innerHTML = pills(tags);
+document.getElementById('hovertags').innerHTML = pills(tags.slice(0, 5));
+document.getElementById('cartags').innerHTML = pills(tags.slice(0, 5));
+
+// Media carousel: the trailer first, muted like Steam's (the controls unmute it), then the screenshots.
+const shots = ['01-fight-jade-king','02-combo-impact','03-choose-target','04-night-market','05-recruit-die','06-fight-ghost-tide',
+  '07-black-hole-lens','08-black-hole-shot','09-star-atlas','10-combo-book','11-title'];
+const stage = document.getElementById('stage'), strip = document.getElementById('strip');
+let current = 0;
+function showTrailer() {
+  stage.innerHTML = `<video src="trailer/starthrow-trailer.mp4" poster="trailer/thumbnail.jpg" autoplay muted controls playsinline></video>`;
+  stage.querySelector('video').addEventListener('ended', () => { if (current === 0) show(1); });
+}
+function show(i) {
+  current = i;
+  [...strip.children].forEach((b, j) => b.classList.toggle('on', j === i));
+  if (i === 0) return showTrailer();
+  stage.innerHTML = `<img class="shot" src="screenshots/${shots[i - 1]}.jpg" alt="">`;
+}
+strip.innerHTML = `<button class="play" style="background-image:url(trailer/thumbnail.jpg)" title="Trailer"></button>` +
+  shots.map(s => `<button style="background-image:url(screenshots/thumbs/${s}.jpg)" title="${s}"></button>`).join('');
+[...strip.children].forEach((b, i) => b.addEventListener('click', () => show(i)));
+show(0);
+
+const fit = () => { document.body.style.zoom = Math.min(1, innerWidth / 1240); };
+addEventListener('resize', fit);
+fit();
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  for (const v of document.querySelectorAll('video')) { v.autoplay = false; v.pause(); v.controls = true; }
+}
+</script>
+</body>
+</html>
